@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #0F172A;
+  --color-surface: #1E293B;
+  --color-section-light: #F8FAFC;
+  --color-accent: #F59E0B;
+  --color-accent-hover: #D97706;
+}
+
+@layer base {
+  :root {
+    --color-primary: #0F172A;
+    --color-surface: #1E293B;
+    --color-section-light: #F8FAFC;
+    --color-accent: #F59E0B;
+    --color-accent-hover: #D97706;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+  }
+}
